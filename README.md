@@ -10,25 +10,13 @@
 * Docker & Docker Compose
 * npm
 
-### 1. Start PostgreSQL
-
-```bash
-docker compose up -d
-```
-
-### 2. Install dependencies
+### 1. Install dependencies
 
 ```bash
 npm install
 ```
 
-### 3. Run database migrations
-
-```bash
-npx prisma migrate dev
-```
-
-### 4. Start application
+### 2. Start application
 
 ```bash
 npm run start:dev
@@ -53,6 +41,13 @@ npm run test
 ---
 
 ## API Usage Examples (curl)
+
+Get all vulnerabilities:
+
+curl --location 'http://localhost:8080/chaos/vulnerabilities'
+
+Get vulnerabilities grouped by IP:
+curl --location 'http://localhost:8080/chaos/vulnerabilities-by-ip'
 
 ---
 
